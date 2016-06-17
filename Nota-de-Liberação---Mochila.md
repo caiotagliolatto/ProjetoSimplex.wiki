@@ -22,7 +22,7 @@ Entradas:
 
 **Problemas:**
 
-* Assim como o simplex, não possui método para limpar a tabela nem os campos obrigatórios. Sendo assim, é necessário fechar o projeto e abrir novamente para novos cálculos.
+* Nenhum problema significativo. Programa funcional
 
 ### 3. COMPATIBILIDADE
 
